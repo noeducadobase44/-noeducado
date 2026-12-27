@@ -1,0 +1,2 @@
+# -noeducado
+servidor 
